@@ -21,3 +21,4 @@ Voor het concept zat ik te denken aan een matching app die personen match die op
 - Mensen die 
 
 ### **Wireframe**
+![](https://github.com/Mentalyzd/Fitbud/issues/1#issue-824019289)
