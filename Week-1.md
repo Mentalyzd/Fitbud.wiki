@@ -12,7 +12,7 @@ Voor het concept zat ik te denken aan een matching app die personen match die op
 - Wanneer ik een persoon heb gevonden wil ik zien welke rating hij heeft zodat ik beter kan bepalen of ik met hem wil sporten.
 
 ### **Requirements List**
-- Er moet gefilterd kunnen worden
+- Er moet gezocht kunnen worden
 - Personen moeten een account aan kunnen maken
 - Gebruikers moeten persoonlijke informatie toe kunnen voegen
 - Functie om mensen op te slaan
