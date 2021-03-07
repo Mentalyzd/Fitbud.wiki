@@ -20,5 +20,8 @@ Voor het concept zat ik te denken aan een matching app die personen match die op
 ### **Concept/Target Audience**
 - Mensen die 
 
-### **Wireframe**
+### **Wireframes**
 ![](https://user-images.githubusercontent.com/32453774/110254787-ec375700-7f90-11eb-8d7a-2203fbba4abf.jpg)
+
+### **Wireflow**
+![](https://user-images.githubusercontent.com/32453774/110254785-eb9ec080-7f90-11eb-9f92-532e49c7f4e0.jpg)
