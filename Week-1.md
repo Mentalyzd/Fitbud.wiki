@@ -18,7 +18,7 @@ Voor het concept zat ik te denken aan een matching app die personen match die op
 - Functie om mensen op te slaan
 
 ### **Concept/Target Audience**
-- Mensen die 
+Mijn app gaat zich focussen op iedereen die graag met nieuwe mensen in contact wil komen. Dit doe ik op basis van fitness voorkeuren. 
 
 ### **Wireframes**
 ![](https://user-images.githubusercontent.com/32453774/110254787-ec375700-7f90-11eb-8d7a-2203fbba4abf.jpg)
