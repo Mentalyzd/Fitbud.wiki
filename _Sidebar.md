@@ -9,3 +9,5 @@
 <br>
 <br>
 [Het Design](https://github.com/Mentalyzd/Fitbud/wiki/Het-Design)
+
+## Onderzoek
