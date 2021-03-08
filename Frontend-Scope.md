@@ -14,7 +14,10 @@ if (false) {
 }
 console.log(bericht); // Error: kan variabele niet vinden
 ```
-``var`` is niet Bepert door een block. Deze kan je dan ook na een block aanroepen.
+``var`` is niet beperkt door een block. Deze kan je dan ook na een block aanroepen.
+
+### Functie Scope
+Een functie scope is vergelijkbaar met een block, alleen word bij deze scope de ``var`` wel beperkt tot de functie. Je kan dus stellen dat als je een variabele in een functie maakt je deze niet daar buiten kan aanroepen.
 
 ## Bronnen
 Ravindu Senaratne. (2020, 18 mei). Everything You Need to Know About JavaScript Scope. Medium.
