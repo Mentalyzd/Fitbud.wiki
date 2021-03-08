@@ -4,10 +4,11 @@ Voor het concept zat ik te denken aan een matching app die personen match die op
 Mijn app gaat zich focussen op iedereen die graag met nieuwe mensen in contact wil komen. Dit doe ik op basis van fitness voorkeuren. 
 
 ## Functionaliteits eisen
-- Er moet gezocht kunnen worden
-- Personen moeten een account aan kunnen maken
-- Gebruikers moeten persoonlijke informatie toe kunnen voegen
-- Functie om mensen op te slaan
+- Gebruikers moeten een account aan kunnen maken
+- Gebruikers moeten kunnen inloggen
+- Gebruikers moeten persoonlijke informatie kunnen aanpassen
+- Gebruikers moeten kunnen zoeken op personen
+- Gebruikers moeten elkaar kunnen liken
 
 ## **Job Stories**
 - Wanneer ik opzoek ben naar personen wil ik deze kunnen filteren zodat ik de juiste personen krijg.
