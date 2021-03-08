@@ -26,6 +26,7 @@ Een functie scope is vergelijkbaar met een block, alleen word bij deze scope de 
 De global scope is de godfather van de scopes. Wanneer je een variabele aanmaakt in deze scope, kan je deze aanroepen in elk andere lokale scope.
 ```js
 var bericht = 'Hallo Wereld';
+
 function leesBericht() {
 
    console.log(bericht);
