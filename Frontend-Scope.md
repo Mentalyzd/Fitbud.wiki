@@ -14,6 +14,7 @@ if (false) {
 }
 console.log(bericht); // Error: kan variabele niet vinden
 ```
+``var`` is niet Bepert door een block. Deze kan je dan ook na een block aanroepen.
 
 ## Bronnen
 Ravindu Senaratne. (2020, 18 mei). Everything You Need to Know About JavaScript Scope. Medium.
