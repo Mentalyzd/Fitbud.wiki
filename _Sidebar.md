@@ -10,7 +10,7 @@
 <br>
 [Het Design](https://github.com/Mentalyzd/Fitbud/wiki/Het-Design)
 
+## Frontend Onderzoek
 [Frontend Scope](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Scope)
-## Onderzoek
-<br>
-<br>
+
+
