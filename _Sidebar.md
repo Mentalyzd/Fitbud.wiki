@@ -17,7 +17,7 @@
 [Frontend Context](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Context)
 <br>
 <br>
-[Frontend Closures](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Closures)
+[Frontend Closure](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Closure)
 <br>
 <br>
 [Frontend Hoisting](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Hoisting)
