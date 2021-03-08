@@ -39,6 +39,22 @@ leesBericht(); // 'Hallo Wereld'
 Deze variabelen worden ook wel **Globale variabelen** genoemd
 
 ## Aparte Scope
+### Lexical Scope
+Wanneer er een functie in een andere functie zit, kan de binnenste functie de variabelen uit de buitenste functie bereiken. Dit noem je de Lexical Scope.
+```js
+function buitenFunc() {
+
+   var bericht = 'Hallo Wereld';
+   
+   function binnenFunc() {
+      console.log(bericht);
+   }
+   
+   binnenFunc();
+}
+
+buitenFunc(); // 'Hallo Wereld'
+```
 
 ## Bronnen
 Ravindu Senaratne. (2020, 18 mei). Everything You Need to Know About JavaScript Scope. Medium.
