@@ -1,5 +1,8 @@
 Voor het concept zat ik te denken aan een matching app die personen match die opzoek zijn naar gym buddies. Op deze manier kan je altijd met iemand sporten en misschien wel van elkaar leren.
 
+# De Doelgroep
+Mijn app gaat zich focussen op iedereen die graag met nieuwe mensen in contact wil komen. Dit doe ik op basis van fitness voorkeuren. 
+
 ## **Job Stories**
 - Wanneer ik opzoek ben naar personen wil ik deze kunnen filteren zodat ik de juiste personen krijg.
 - Wanneer ik een match heb gevonden wil ik die kunnen spreken zodat wij kunnen afspreken om te sporten.
@@ -12,9 +15,6 @@ Voor het concept zat ik te denken aan een matching app die personen match die op
 - Personen moeten een account aan kunnen maken
 - Gebruikers moeten persoonlijke informatie toe kunnen voegen
 - Functie om mensen op te slaan
-
-### **Concept/Target Audience**
-Mijn app gaat zich focussen op iedereen die graag met nieuwe mensen in contact wil komen. Dit doe ik op basis van fitness voorkeuren. 
 
 ### **Wireframes**
 ![](https://user-images.githubusercontent.com/32453774/110254787-ec375700-7f90-11eb-8d7a-2203fbba4abf.jpg)
