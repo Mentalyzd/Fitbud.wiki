@@ -20,6 +20,16 @@ console.log(bericht); // Error: kan variabele niet vinden
 Een functie scope is vergelijkbaar met een block, alleen word bij deze scope de ``var`` wel beperkt tot de functie. Je kan dus stellen dat als je een ``var``, ``const`` & ``let`` in een functie maakt je deze nooit daar buiten kan aanroepen.
 
 ## Global Scope
+De global scope is de godfather van de scopes. Wanneer je een variabele aanmaakt in deze scope, kan je deze aanroepen in elk andere lokale scope.
+```
+var bericht = 'Hallo Wereld';
+function leesBericht() {
+   console.log(bericht);
+}
+leesBericht(); // 'Hallo Wereld'
+```
+
+Deze variabelen worden ook wel **Globale variabelen** genoemd
 
 ## Bronnen
 Ravindu Senaratne. (2020, 18 mei). Everything You Need to Know About JavaScript Scope. Medium.
