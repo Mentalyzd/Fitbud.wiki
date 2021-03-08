@@ -1,4 +1,3 @@
-Code uit de bash tutorial.sh TWVudGFseXpkCg==
 ## Week 1
 
 ### Het concept
