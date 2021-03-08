@@ -9,9 +9,12 @@ Er zijn twee verschillende local scopes:
 Een block is het gebied in een if statements en loops en eigen overal waar je de ``{}`` hebt. Binnen een block kan je **const** & **let** aanmaken en ook aanroepen. Wanneer je buiten het block dezelfde **const** & **let** wilt aanroepen kan Javascript daar niet bij een geeft hij een error.
 ```js
 if (false) {
+
    const bericht = 'Hallo Wereld';
    console.log(bericht); // geeft 'Hallo Wereld'
+
 }
+
 console.log(bericht); // Error: kan variabele niet vinden
 ```
 ``var`` is niet beperkt door een block. Deze kan je dan ook na een block aanroepen.
@@ -24,8 +27,11 @@ De global scope is de godfather van de scopes. Wanneer je een variabele aanmaakt
 ```js
 var bericht = 'Hallo Wereld';
 function leesBericht() {
+
    console.log(bericht);
+
 }
+
 leesBericht(); // 'Hallo Wereld'
 ```
 
