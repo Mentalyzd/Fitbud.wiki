@@ -13,4 +13,4 @@
 ## Onderzoek
 <br>
 <br>
-[Front-end Scope](https://github.com/Mentalyzd/Fitbud/wiki/Front-end:-Scope)
+[Frontend Scope](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Scope)
