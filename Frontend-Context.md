@@ -16,10 +16,15 @@ Een ander voorbeeld van het woord "dit" in het echte leven is, "Er komt een orka
 
 ```js
 var jantje = {
+
   leeftijd: 37,
+
   checkLeeftijd: function() {
+
     return this.leeftijd;
+
   }
+
 };
 
 console.log(jantje.checkLeeftijd()); //Output: 37
