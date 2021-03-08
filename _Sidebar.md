@@ -11,3 +11,6 @@
 [Het Design](https://github.com/Mentalyzd/Fitbud/wiki/Het-Design)
 
 ## Onderzoek
+<br>
+<br>
+[Front-end: Scope](https://github.com/Mentalyzd/Fitbud/wiki/Het-Design)
