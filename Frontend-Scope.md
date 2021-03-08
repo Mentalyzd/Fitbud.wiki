@@ -7,7 +7,7 @@ Er zijn twee verschillende local scopes:
 
 ### Block Scope
 Een block is het gebied in een if statements en loops en eigen overal waar je de ``{}`` hebt. Binnen een block kan je **const** & **let** aanmaken en ook aanroepen. Wanneer je buiten het block dezelfde **const** & **let** wilt aanroepen kan Javascript daar niet bij een geeft hij een error.
-```
+```js
 if (false) {
    const bericht = 'Hallo Wereld';
    console.log(bericht); // geeft 'Hallo Wereld'
@@ -21,7 +21,7 @@ Een functie scope is vergelijkbaar met een block, alleen word bij deze scope de 
 
 ## Global Scope
 De global scope is de godfather van de scopes. Wanneer je een variabele aanmaakt in deze scope, kan je deze aanroepen in elk andere lokale scope.
-```
+```js
 var bericht = 'Hallo Wereld';
 function leesBericht() {
    console.log(bericht);
