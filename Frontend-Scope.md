@@ -1,4 +1,4 @@
-## Wat is scope?
+## Wat is een scope?
 Scope is een term binnen programmeren waarbij de bereikbaarheid van variabelen, functies en objecten word aangeduid.
 
 ## Local Scope
