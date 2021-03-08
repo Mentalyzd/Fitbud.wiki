@@ -5,4 +5,6 @@
 - Wanneer ik een persoon heb gevonden wil ik zien welke rating hij heeft zodat ik beter kan bepalen of ik met hem wil sporten.
 
 ## Mijn gekozen job story
+Uiteindelijk heb ik gekozen voor meer dan één job story omdat ik vond dat ik dat wel aan kon en het leuk vind om te doen.
 - Wanneer ik een leuke match heb gevonden wil ik deze opslaan zodat wij vaker kunnen afspreken.
+
