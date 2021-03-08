@@ -12,7 +12,7 @@ console.log(this.leeftijd); //output: 23
 console.log(window.leeftijd); //output: 23
 ```
 ### Function context
-Een ander voorbeeld van het woord "dit" in het echte leven is, "Er komt een orkaan aan, dit is erg zorgelijk". In dit geval weet je wel waar de context over gaat, namelijk over een orkaan. Opnieuw is het in Javascript vergelijkbaar. In het voorbeeld hieronder verwijst ``this`` naar het object ``js var jantje = {}``
+Een ander voorbeeld van het woord "dit" in het echte leven is, "Er komt een orkaan aan, dit is erg zorgelijk". In dit geval weet je wel waar de context over gaat, namelijk over een orkaan. Opnieuw is het in Javascript vergelijkbaar. In het voorbeeld hieronder verwijst ``this`` naar het object ``jantje``. De context is dus duidelijk voor Javascript en het weet waar het naar moet verwijzen.
 
 ```js
 var jantje = {
