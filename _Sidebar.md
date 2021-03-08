@@ -12,5 +12,18 @@
 
 ## Frontend Onderzoek
 [Frontend Scope](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Scope)
+<br>
+<br>
+[Frontend Context](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Context)
+<br>
+<br>
+[Frontend Closures](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Closures)
+<br>
+<br>
+[Frontend Hoisting](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Hoisting)
+<br>
+<br>
+[Frontend Linters](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Linters)
+
 
 
