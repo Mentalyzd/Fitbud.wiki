@@ -25,5 +25,7 @@
 <br>
 [Frontend Linters](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Linters)
 
+## App Installeren
+[Hoe te installeren]()
 
 
