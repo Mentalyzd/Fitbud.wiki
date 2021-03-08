@@ -12,5 +12,5 @@ console.log(window.leeftijd); //output: 23
 ```
 
 ## Bronnen
-Ravindu Senaratne. (2020, 18 mei). Everything You Need to Know About JavaScript Scope. Medium.
-https://medium.com/front-end-weekly/get-familiar-with-javascript-scope-c62f76348b82
+Michał Witkowski. (2017, 6 okt). The many faces of `this` in javascript. Pragmatists.
+https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e
