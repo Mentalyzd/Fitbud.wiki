@@ -1,5 +1,5 @@
 ## Wat is Closure?
-Closure is een Javascript feature waarbij variabele van geneste functies beschikbaar is van elkaar. Hieronder is een simpele **closure** te zien. 
+Closure is een Javascript feature waarbij geneste functies de variabele van de parent functie onthoud. Wanneer er vanuit de geneste functie een parent variabele word opgevraagd, heeft hij hier toegang tot ook al bestaat de variabele niet meer in de parent functie. De geneste functie slaat dus de variabele van de parent op ookal is de functie niet meer actief. Hieronder is een simpele **closure** te zien. 
 
 ```
 function Buiten() {
@@ -26,5 +26,7 @@ console.log(window.leeftijd); //output: 23
 ```
 
 ## Bronnen
-Prashant Ram. (2018, 16 jan). A simple guide to help you understand closures in JavaScript. Medium.
+**WebDevSimplified.** Learn Closures In 7 Minutes. (2019, 3 dec). [Video]. YouTube.
+https://www.youtube.com/watch?v=3a0I8ICR1Vg&ab_channel=WebDevSimplified
+**Prashant Ram.** (2018, 16 jan). A simple guide to help you understand closures in JavaScript. Medium.
 https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
