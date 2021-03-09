@@ -56,7 +56,7 @@ a = 25
 
 ```
 
-Zoals je ziet geeft Javascript de waarde ``Undifined`` terug, dit betekent dat de variabele wel bestaat maar niks is toegewezen. Als je dit met ``const`` of ``let`` zou doen werkt dit niet, deze ondersteunen geen een **hoisting** en geven een error.
+Zoals je ziet geeft Javascript de waarde ``Undifined`` terug, dit betekent dat de variabele wel bestaat maar niks is toegewezen. Als je dit met ``const`` of ``let`` zou doen werkt dit niet, deze ondersteunen geen **hoisting** en geven een error terug.
 
 ## Bronnen
 **5-Minute Web Dev.** Hoisting in JavaScript Explained in (About) 5 Minutes. (2018, 29 jan). [Video]. YouTube.
