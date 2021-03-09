@@ -1,5 +1,5 @@
 ## Wat is Hoisting?
-Hoisting is een feature in Javascript waarbij tijdens het compilen ruimte word vrijgemaakt in het geheugen van je computer voor alle variabele en functie. Hierdoor kan je variabele al een waarde meegeven zonder dat hij in de code al gedeclareerd is. Hieronder is te zien hoe dat ongeveer gaat.
+Hoisting is een feature in Javascript waarbij tijdens het compilen ruimte word vrijgemaakt in het geheugen van je computer voor alle variabele en functie. Hierdoor kan je variabele van te voren een waarde meegeven zonder dat hij in de code al gedeclareerd is. Hieronder is te zien hoe dat ongeveer gaat.
 ```js
 // Code vóór de compiler
 
