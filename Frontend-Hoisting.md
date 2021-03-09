@@ -14,6 +14,8 @@ Tijdens het compilen worden alle variabelen en functies geladen in het ram geheu
 
 ```js
 
+// Code tijdens de compiler
+
 // Stap 1
 // Compiler laad de variabele in
 
@@ -29,6 +31,9 @@ console.log(a); //Output: 25
 Als je ``var a`` zou console loggen voor dat je een waarde er aan toewijst gebeurd er het volgende:
 
 ```js
+
+// Code tijdens de compiler
+
 // Stap 1
 // Compiler laad de variabele in
 
