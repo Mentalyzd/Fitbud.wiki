@@ -1,1 +1,1 @@
-<img src="https://user-images.githubusercontent.com/32453774/110541570-3a329300-8128-11eb-9b58-12264d2dd60b.png" width="10"> || Blok Tech Wiki || © [Christiaan Zandbergen](https://github.com/Mentalyzd) || Tech 1 || © Fitbud 
+© [Christiaan Zandbergen](https://github.com/Mentalyzd) || Blok Tech Wiki || Tech 1 || <img src="https://user-images.githubusercontent.com/32453774/110541570-3a329300-8128-11eb-9b58-12264d2dd60b.png" width="10"> Fitbud
