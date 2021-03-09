@@ -1,28 +1,25 @@
 ## Wat is Closure?
-Closure is een Javascript feature waarbij geneste functies de variabele van de parent functie onthoud. Wanneer er vanuit de geneste functie een parent variabele word opgevraagd, heeft hij hier toegang tot ook al bestaat de variabele niet meer in de parent functie. De geneste functie slaat dus de variabele van de parent op ookal is de functie niet meer actief. Hieronder is een simpele **closure** te zien. 
+Closure is een Javascript feature waarbij geneste functies de variabele van de parent functie onthoud. Wanneer er vanuit de geneste functie een parent variabele word opgevraagd, heeft hij hier toegang tot ook al bestaat de variabele niet meer in de parent functie. De geneste functie slaat dus de variabele van de parent op ookal is de functie niet meer actief.
 
-```
-function Buiten() {
-
-   var b = 10;
-   function binnen() {
-        
-         var a = 20; 
-         console.log(a+b);
-    }
-   return binnen;
-}
-```
-
-### Globale context
-``this`` kan je vergelijk met het echte leven. Zonder context van een zin, refereert het woord "dit" naar niks. In Javascript is dat hetzelfde. Javascript weet zonder context niet waar ``this`` naar verwijst. Hierdoor verwijst buiten alle functie om ``this`` automatisch naar het ``window`` object.
+Hieronder is een voorbeeld **closure** te zien.
+Wanneer ``var X = outer();`` word aangeroepen, word de variabele ``b = 10`` aangemaakt. Wanneer de functie outer klaar is met draaien bestaat de variabele ``b = 10`` eigenlijk niet meer. Toch wanneer ``X();`` word uitgevoerd heeft de functie inner wel toegang tot de variabele b, ondanks dat hij eigenlijk niet bestaat. Dit komt doordat de functie inner, de variabele van de outer functie heeft op geslagen.
 
 ```js
-var leeftijd = 23;
+function outer() {
 
-console.log(this.leeftijd); //output: 23
+var b = 10;
 
-console.log(window.leeftijd); //output: 23
+   function inner() {
+        
+         var a = 20; 
+         console.log(a + b);
+    }
+   return inner;
+}
+
+var X = outer();
+
+X(); //Output: 30
 ```
 
 ## Bronnen
