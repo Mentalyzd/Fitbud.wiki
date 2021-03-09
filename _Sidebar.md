@@ -12,6 +12,9 @@
 [Het Design](https://github.com/Mentalyzd/Fitbud/wiki/Het-Design)
 
 ## Frontend Onderzoek
+[Frontend Linters](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Progressive-Enhancement)
+<br>
+
 [Frontend Scope](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Scope)
 <br>
 
@@ -23,8 +26,6 @@
 
 [Frontend Hoisting](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Hoisting)
 <br>
-
-[Frontend Linters](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Linters)
 
 
 
