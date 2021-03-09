@@ -46,18 +46,6 @@ console.log(a); //Output: Undifined
 
 a = 25
 
-// Geschreven code
-
-/*
-
-console.log(a); // Output: 25
-
-var a;
-
-a = 25;
-
-*/
-
 ```
 
 Zoals je ziet geeft Javascript de waarde ``Undifined```terug, dit betekent dat de variabele wel bestaat. Als je dit met ``const`` of ``let`` zou doen werkt dit niet.
