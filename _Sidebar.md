@@ -1,4 +1,7 @@
 # Wiki content
+[Home](https://github.com/Mentalyzd/Fitbud/wiki)
+<br>
+
 ## Het Concept
 [Het Idee/Concept](https://github.com/Mentalyzd/Fitbud/wiki/Het-Idee-Concept)
 <br>
