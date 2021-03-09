@@ -58,7 +58,19 @@ a = 25
 
 Zoals je ziet geeft Javascript de waarde ``Undifined`` terug, dit betekent dat de variabele wel bestaat maar niks is toegewezen. Als je dit met ``const`` of ``let`` zou doen werkt dit niet, deze ondersteunen geen **hoisting** en geven een error terug.
 
-### Hoisting bij functies
+### Hoe werkt hoisting bij functies?
+Hoisting bij functies werkt hetzelfde al variabelen. Je kan een functie aanroepen voor dat de functie aangemaakt is. In het voorbeeld hieronder is dat te zien:
+```js
+// Code vóór de compiler
+
+zegHallo();
+
+function zegHallo() {
+   console.log('Hallo!!!'); // Output: Hallo!!!
+}
+
+
+``` 
 
 ## Bronnen
 **5-Minute Web Dev.** Hoisting in JavaScript Explained in (About) 5 Minutes. (2018, 29 jan). [Video]. YouTube.
