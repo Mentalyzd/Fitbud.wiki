@@ -1,7 +1,7 @@
 ## Wat is Hoisting?
 Hoisting is een feature in Javascript waarbij tijdens het compilen ruimte word vrijgemaakt voor alle variabele en functie. Hierdoor kan je variabele al een waarde meegeven zonder dat hij in de code al gedeclareerd is. Hieronder is te zien hoe dat ongeveer gaat.
 ```js
-Voor compiler
+// Code voor de compiler
 
 a = 25;
 
@@ -10,6 +10,23 @@ var a;
 console.log(a);
 
 ```
+Tijdens het compilen worden alle variabelen en functies geladen in het ram geheugen.
+
+```js
+
+// Stap 1
+// Compiler laad de variabele in
+
+var a;
+
+// Stap 2
+// Run Normale code zoals jij het geschreven hebt
+
+a = 25
+
+console.log(a);
+```
+
 <br>
 
 ```js
