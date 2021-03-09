@@ -24,13 +24,23 @@ var a;
 
 a = 25
 
-console.log(a);
+console.log(a); //Output: 25
 ```
-
-<br>
+Als je ``var a`` zou console loggen voor dat je een waarde er aan toewijst gebeurd er het volgende:
 
 ```js
-Iets
+// Stap 1
+// Compiler laad de variabele in
+
+var a;
+
+// Stap 2
+// Run Normale code zoals jij het geschreven hebt
+
+console.log(a); //Output: Undifined
+
+a = 25
+
 ```
 
 ## Bronnen
