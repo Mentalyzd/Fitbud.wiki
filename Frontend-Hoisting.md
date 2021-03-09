@@ -1,5 +1,5 @@
 ## Wat is Hoisting?
-Hoisting is een feature in Javascript waarbij tijdens het compilen ruimte word vrijgemaakt voor alle variabele en functie. Hierdoor kan je variabele al een waarde meegeven zonder dat hij in de code al gedeclareerd is. Hieronder is te zien hoe dat ongeveer gaat.
+Hoisting is een feature in Javascript waarbij tijdens het compilen ruimte word vrijgemaakt in het geheugen van je computer voor alle variabele en functie. Hierdoor kan je variabele al een waarde meegeven zonder dat hij in de code al gedeclareerd is. Hieronder is te zien hoe dat ongeveer gaat.
 ```js
 // Code vóór de compiler
 
@@ -26,6 +26,8 @@ var a;
 
 a = 25
 
+//var a; oude plek
+
 console.log(a); //Output: 25
 ```
 Als je ``var a`` zou console loggen voor dat je een waarde er aan toewijst gebeurd er het volgende:
@@ -48,7 +50,7 @@ a = 25
 
 ```
 
-Zoals je ziet geeft Javascript de waarde ``Undifined`` terug, dit betekent dat de variabele wel bestaat. Als je dit met ``const`` of ``let`` zou doen werkt dit niet.
+Zoals je ziet geeft Javascript de waarde ``Undifined`` terug, dit betekent dat de variabele wel bestaat maar niks is toegewezen. Als je dit met ``const`` of ``let`` zou doen werkt dit niet, deze geven een error.
 
 ## Bronnen
 **5-Minute Web Dev.** Hoisting in JavaScript Explained in (About) 5 Minutes. (2018, 29 jan). [Video]. YouTube.
