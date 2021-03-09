@@ -7,7 +7,7 @@ a = 25;
 
 var a;
 
-console.log(a);
+console.log(a); // Output: 25
 
 ```
 Tijdens het compilen worden alle variabelen en functies geladen in het ram geheugen.
@@ -45,6 +45,18 @@ var a;
 console.log(a); //Output: Undifined
 
 a = 25
+
+// Geschreven code
+
+/*
+
+console.log(a); // Output: 25
+
+var a;
+
+a = 25;
+
+*/
 
 ```
 
