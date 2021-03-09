@@ -28,3 +28,5 @@ Javascript is de topping op je taart. Javascript word gebruikt om de functionali
 **Tiffany Tse.** What is Progressive Enhancement and Why Should You Care?. (2017, 15 feb). Shopify.
 https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
 <br>
+**Adewale Abati.** A quick introduction to progressive enhancement. (2019, 11 oct). LogRocket.
+https://blog.logrocket.com/a-quick-introduction-to-progressive-enhancement/
