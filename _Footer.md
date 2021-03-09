@@ -1,1 +1,1 @@
-[MIT](https://github.com/Mentalyzd/Fitbud/blob/main/LICENSE) || Blok Tech Wiki || © [Christiaan Zandbergen](https://github.com/Mentalyzd) || Tech 1 
+[MIT](https://github.com/Mentalyzd/Fitbud/blob/main/LICENSE) || Blok Tech Wiki || © [Christiaan Zandbergen](https://github.com/Mentalyzd) || Tech 1 || © Fitbud 
