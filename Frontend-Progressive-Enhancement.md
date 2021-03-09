@@ -16,9 +16,9 @@ Javascript is de topping op je taart. Javascript word gebruikt om de functionali
 ### Technieken voor het toepassen van Progressive Enhancement
 1. Vermijd het gebruik van inline-styling.
 2. Zorg dat al je Javascript code op een plek zit, gebruik daarom geen inline-javasript als
-```html
+``html
 <input type="text" name="date" onchange="validateDate()" />
-```
+``
 3. Gebruik zo min mogelijk web fonts, de laadtijden van apps kan hier drastisch op achteruit gaan.
 4. Zorg dat je applicatie responsive is, gebruik bijvoorbeeld de mobile-first benadering.
 5. Lazy loading is een techniek waarbij je alleen foto's laad wanneer ze in beeld zijn, dit verbeterd laadtijden.
