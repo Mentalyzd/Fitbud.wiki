@@ -99,6 +99,10 @@ zegHallo();
 
 ``` 
 
+### Dit zou toch ook moeten werken?
+```js
+```
+
 ## Bronnen
 **5-Minute Web Dev.** Hoisting in JavaScript Explained in (About) 5 Minutes. (2018, 29 jan). [Video]. YouTube.
 https://www.youtube.com/watch?v=AplVrrwY1TI&ab_channel=5-MinuteWebDev
