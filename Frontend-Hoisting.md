@@ -69,6 +69,33 @@ function zegHallo() {
    console.log('Hallo!!!'); // Output: Hallo!!!
 }
 
+```
+
+
+
+```js
+
+// Code tijdens de compiler
+
+// Stap 1
+// Compiler slaat de complete functie op in geheugen
+
+function zegHallo() {
+   console.log('Hallo!!!'); // Output: Hallo!!!
+}
+
+
+
+
+// Stap 2
+// Run normale code zoals het geschreven is
+
+zegHallo();
+
+// function zegHallo() {
+   // console.log('Hallo!!!'); // Output: Hallo!!!
+// } 
+// oude plek
 
 ``` 
 
