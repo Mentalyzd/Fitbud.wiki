@@ -11,7 +11,7 @@ Css word gezien als toevoeging, als het lekker laagje glazuur op een taart. Css 
 
 <img src="https://cdn.shopify.com/s/files/1/0533/2089/files/partners_blog_progressive_enhancement_javascript.png?format=webp&v=1487158840" width=400><br>
 ### Javascript is je laatste redmiddel 
-
+Javascript is de topping op je taart. Javascript word gebruikt om de functionaliteit van een applicatie te verbreedden. Het is ook het meeste ingewikkeld in het oogpunt van progressive enhancement. Sommige functie verschillen van browser tot browser. Wanneer een browser geen support biedt, wil je wel dat het nog steeds werkt. Als je echt geen andere manier hebt om een functionaliteit af te handelen dan zal je wel met Javascript moeten werken. Het is dan handig om wel te ontwerpen voor wat er gebeurd als Javascript niet aanwezig is. Hierdoor zet je een minimale baseline voor wat er met je applicatie gedaan kan worden.
 
 ## Bronnen
 **Tiffany Tse.** What is Progressive Enhancement and Why Should You Care?. (2017, 15 feb). Shopify.
