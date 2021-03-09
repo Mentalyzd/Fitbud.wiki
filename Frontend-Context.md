@@ -31,5 +31,5 @@ console.log(jantje.checkLeeftijd()); //Output: 37
 ```
 
 ## Bronnen
-Michał Witkowski. (2017, 6 okt). The many faces of `this` in javascript. Pragmatists.
+**Michał Witkowski.** (2017, 6 okt). The many faces of `this` in javascript. Pragmatists.
 https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e
