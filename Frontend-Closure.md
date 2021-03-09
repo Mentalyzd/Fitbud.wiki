@@ -1,5 +1,5 @@
 ## Wat is Closure?
-Closure is een Javascript feature waarbij geneste functies de variabele van de parent functie onthoud. Wanneer er vanuit de geneste functie een parent variabele word opgevraagd, heeft hij hier toegang tot ook al bestaat de variabele niet meer in de parent functie. De geneste functie slaat dus de variabele van de parent op ookal is de functie niet meer actief.
+Closure is een Javascript feature waarbij geneste functies de variabele van de parent functie onthoud. Wanneer er vanuit de geneste functie een parent variabele word opgevraagd. hij heeft hier toegang tot, ook al bestaat de variabele niet meer in de parent functie. De geneste functie slaat dus de variabele van de parent op ookal is de functie niet meer actief.
 
 Hieronder is een voorbeeld **closure** te zien.
 Wanneer ``var X = outer();`` word aangeroepen, word de variabele ``b = 10`` aangemaakt. Wanneer de functie outer klaar is met draaien bestaat de variabele ``b = 10`` eigenlijk niet meer. Toch wanneer ``X();`` word uitgevoerd heeft de functie inner wel toegang tot de variabele b, ondanks dat hij eigenlijk niet bestaat. Dit komt doordat de functie inner, de variabele van de outer functie heeft op geslagen.
