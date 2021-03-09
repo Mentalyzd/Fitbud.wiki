@@ -16,7 +16,7 @@ Javascript is de topping op je taart. Javascript word gebruikt om de functionali
 ### Technieken voor het toepassen van Progressive Enhancement
 1. Vermijd het gebruik van inline-styling
 2. Zorg dat al je Javascript code op een plek zit, gebruik daarom geen inline-javasript als
-```js 
+```html
 input type="text" name="date" onchange="validateDate()" />
 ```
 ## Bronnen
