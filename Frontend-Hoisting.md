@@ -44,6 +44,9 @@ Als je ``var a`` zou console loggen voor dat je een waarde er aan toewijst gebeu
 
 var a;
 
+
+
+
 // Stap 2
 // Run normale code zoals het geschreven is
 
