@@ -92,10 +92,10 @@ function zegHallo() {
 
 zegHallo();
 
+// Oude "locatie" van de functie
 // function zegHallo() {
    // console.log('Hallo!!!'); // Output: Hallo!!!
 // } 
-// oude plek
 
 ``` 
 
