@@ -43,6 +43,8 @@ a = 25
 
 ```
 
+Zoals je ziet geeft Javascript de waarde ``Undifined```terug, dit betekent dat de variabele wel bestaat. Als je dit met ``const`` of ``let`` zou doen werkt dit niet.
+
 ## Bronnen
 **5-Minute Web Dev.** Hoisting in JavaScript Explained in (About) 5 Minutes. (2018, 29 jan). [Video]. YouTube.
 https://www.youtube.com/watch?v=AplVrrwY1TI&ab_channel=5-MinuteWebDev
