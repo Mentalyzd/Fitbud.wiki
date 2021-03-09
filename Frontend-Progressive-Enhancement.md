@@ -14,11 +14,16 @@ Css word gezien als toevoeging, als het lekker laagje glazuur op een taart. Css 
 Javascript is de topping op je taart. Javascript word gebruikt om de functionaliteit van een applicatie te verbreedden. Het is ook het meeste ingewikkeld in het oogpunt van progressive enhancement. Sommige functie verschillen van browser tot browser. Wanneer een browser geen support biedt, wil je wel dat het nog steeds werkt. Als je echt geen andere manier hebt om een functionaliteit af te handelen dan zal je wel met Javascript moeten werken. Het is dan handig om wel te ontwerpen voor wat er gebeurd als Javascript niet aanwezig is. Hierdoor zet je een minimale baseline voor wat er met je applicatie gedaan kan worden.
 
 ### Technieken voor het toepassen van Progressive Enhancement
-1. Vermijd het gebruik van inline-styling
+1. Vermijd het gebruik van inline-styling.
 2. Zorg dat al je Javascript code op een plek zit, gebruik daarom geen inline-javasript als
 ```html
-input type="text" name="date" onchange="validateDate()" />
+<input type="text" name="date" onchange="validateDate()" />
 ```
+3. Gebruik zo min mogelijk web fonts, de laadtijden van apps kan hier drastisch op achteruit gaan.
+4. Zorg dat je applicatie responsive is, gebruik bijvoorbeeld de mobile-first benadering.
+5. Lazy loading is een techniek waarbij je alleen foto's laad wanneer ze in beeld zijn, dit verbeterd laadtijden.
+6. Gebruik feature detection. Hier ga je opzoek naar of een browser een feature ondersteund, is dit niet het geval dan is het niet nodig om een script te laden.
+
 ## Bronnen
 **Tiffany Tse.** What is Progressive Enhancement and Why Should You Care?. (2017, 15 feb). Shopify.
 https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
