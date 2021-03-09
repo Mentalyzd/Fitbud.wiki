@@ -21,6 +21,9 @@ Tijdens het compilen worden alle variabelen en functies geladen in het ram geheu
 
 var a;
 
+
+
+
 // Stap 2
 // Run normale code zoals jij het geschreven hebt
 
