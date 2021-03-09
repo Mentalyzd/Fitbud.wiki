@@ -7,7 +7,11 @@ Bij progressive enhancement word Html gezien als de fundering waar alles op rust
 
 ![](https://cdn.shopify.com/s/files/1/0533/2089/files/partners_blog_progressive_enhancement_css.png?format=webp&v=1487158596)
 ### Css zijn de slingers
-Css word gezien als toevoeging, als het lekker laagje glazuur op een taart. 
+Css word gezien als toevoeging, als het lekker laagje glazuur op een taart. Css is van zichzelf progressively enhanced. Wanneer een browser een regel Css niet herkent, word deze automatisch overgeslagen. Hierdoor werkt de rest van de Css nog wel en kan de applicatie getoond worden zoals die bedoelt was minus dat ene regeltje. Css is erg belangrijk in het verbeteren van een gebruikerservaring voor de browser die het ondersteunen zonder dat de echte functionaliteiten verloren gaan.
+
+![](https://cdn.shopify.com/s/files/1/0533/2089/files/partners_blog_progressive_enhancement_javascript.png?format=webp&v=1487158840)
+### Javascript is je laatste redmiddel 
+
 
 ## Bronnen
 **Tiffany Tse.** What is Progressive Enhancement and Why Should You Care?. (2017, 15 feb). Shopify.
