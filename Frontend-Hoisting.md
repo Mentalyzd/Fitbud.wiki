@@ -101,6 +101,12 @@ zegHallo();
 
 ### Dit zou toch ook moeten werken?
 ```js
+
+zegHallo();
+
+var zegHallo = function() {
+   console.log('Hallo!!!'); // Output: Hallo!!!
+}
 ```
 
 ## Bronnen
