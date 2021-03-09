@@ -20,7 +20,7 @@ Tijdens het compilen worden alle variabelen en functies geladen in het ram geheu
 var a;
 
 // Stap 2
-// Run Normale code zoals jij het geschreven hebt
+// Run normale code zoals jij het geschreven hebt
 
 a = 25
 
@@ -35,7 +35,7 @@ Als je ``var a`` zou console loggen voor dat je een waarde er aan toewijst gebeu
 var a;
 
 // Stap 2
-// Run Normale code zoals jij het geschreven hebt
+// Run normale code zoals jij het geschreven hebt
 
 console.log(a); //Output: Undifined
 
