@@ -9,7 +9,7 @@
 [De Job Stories](https://github.com/Mentalyzd/Fitbud/wiki/De-Job-Stories)
 <br>
 
-[De Wireframes & Wireflow](https://github.com/Mentalyzd/Fitbud/wiki/Wireframes-&-Wireflow)
+[De Wireframes & Wireflow](https://github.com/Mentalyzd/Fitbud/wiki/De-Wireframes-&-Wireflow)
 <br>
 
 [Het Design](https://github.com/Mentalyzd/Fitbud/wiki/Het-Design)
