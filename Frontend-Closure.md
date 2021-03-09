@@ -1,5 +1,18 @@
 ## Wat is Closure?
-Closure is een 
+Closure is een Javascript feature waarbij variabele van geneste functies beschikbaar is van elkaar. Hieronder is een simpele **closure** te zien. 
+
+```
+function Buiten() {
+
+   var b = 10;
+   function binnen() {
+        
+         var a = 20; 
+         console.log(a+b);
+    }
+   return binnen;
+}
+```
 
 ### Globale context
 ``this`` kan je vergelijk met het echte leven. Zonder context van een zin, refereert het woord "dit" naar niks. In Javascript is dat hetzelfde. Javascript weet zonder context niet waar ``this`` naar verwijst. Hierdoor verwijst buiten alle functie om ``this`` automatisch naar het ``window`` object.
