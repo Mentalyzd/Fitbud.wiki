@@ -81,7 +81,7 @@ function zegHallo() {
 // Compiler slaat de complete functie op in geheugen
 
 function zegHallo() {
-   console.log('Hallo!!!'); // Output: Hallo!!!
+   console.log('Hallo!!!');
 }
 
 
@@ -90,23 +90,39 @@ function zegHallo() {
 // Stap 2
 // Run normale code zoals het geschreven is
 
-zegHallo();
+zegHallo(); // Output: Hallo!!!
 
 // Oude "locatie" van de functie
 // function zegHallo() {
-   // console.log('Hallo!!!'); // Output: Hallo!!!
+   // console.log('Hallo!!!');
 // } 
 
 ``` 
 
 ### Dit zou toch ook moeten werken?
+Waarom werkt deze code niet? Dit komt omdat bij een variabele alleen de declaratie word **gehoist**. Bij toewijzingen gebeurt dat dus niet. De functie is dus een toewijzing van de variabele ``var zegHallo`` en word daarom niet opgeslagen in het geheugen van de computer.
 ```js
 
-zegHallo();
+zegHallo(); // Output: Hallo!!!
 
 var zegHallo = function() {
-   console.log('Hallo!!!'); // Output: Hallo!!!
+   console.log('Hallo!!!');
 }
+```
+
+Hieronder zie je wat de compiler van de code maakt:
+```js
+//Stap 1 Maak ruimte vrij voor de variabele zegHallo
+var zegHallo;
+
+//Stap 2 Voer functie uit die niet bestaat.
+zegHallo(); // Error: zegHallo is geen functie
+
+//Stap 3 wijs de functie toe aan de variabele
+zegHallo = function() {
+   console.log('Hallo!!!');
+}
+
 ```
 
 ## Bronnen
