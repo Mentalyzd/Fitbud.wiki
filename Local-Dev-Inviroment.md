@@ -8,6 +8,8 @@ Een Local Dev Inviroment is de plek waar je code ontwikkelt. Het geeft je de mog
 ### Visual Studio Code
 Voor dit project gebruik ik Visual Studio Code. Ik vind deze code editor erg handig omdat alles op een plek zit. Je hebt de terminal, git/github functies en extensies alles in een.
 
+<img src="https://pluralsight2.imgix.net/paths/images/nodejs-45adbe594d.png" width="100">
+
 ### Server
 Als server gebruik ik Node.js met Express. Node is een open-source server enviroment dat runt op javascript. Express is een module wat je kan downloaden voor Node. Met express kan je gemakkelijk routes en een server opstarten. 
 
