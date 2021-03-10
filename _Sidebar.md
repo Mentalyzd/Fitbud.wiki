@@ -18,7 +18,7 @@
 [Git Strategy](https://github.com/Mentalyzd/Fitbud/wiki/Git-Strategy)
 <br>
 
-[Local Dev Inviroment](https://github.com/Mentalyzd/Fitbud/wiki/Local-Dev-Inviroment)
+[Local Dev Enviroment](https://github.com/Mentalyzd/Fitbud/wiki/Local-Dev-Enviroment)
 <br>
 
 ## Frontend Onderzoek
