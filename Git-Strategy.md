@@ -2,7 +2,11 @@
 Git is een versiebeheersoftware die het mogelijk maakt om je projecten te beheren. Zo kan je oudere versies inzien en bekijken wat er is gewijzigd of verwijderd is. Het is erg handig om in teamverband hiermee aan de slag te gaan. Verschillende mensen kunnen tegelijkertijd aan hetzelfde project werken, zonder dat andermans code stuk gaat of niet meer werkt. Je kan ook gemakkelijk terug naar oudere versies van je code wanneer het huidige plan toch niet zo goed heeft uitgepakt.
 
 ## Belangrijke Git terminologie
-- Commiten: 
+- **Repository:** Een repository is een soort map waar alles wat je doet word opgelagen, van je huidige code tot oudere versie en van projectdata tot je Wiki.
+- **Commit:** Deze term betekent dat je het gemodificeerde stukje code klaarmaakt om opgeslagen te worden.
+- **Push:** Pushen hoort enigszins bij commiten, nadat je een commit hebt gemaakt kan je deze pushen. Hierdoor word jou bewerkte stuk code opgeslagen in jou branch/repo.
+- **Pull:** Wanneer je in een team werkt zal je pull vaak gebruiken. Met pull haal je de code op uit een branch die nog niet up-to-date is met jouw stuk code.
+- **Branch:** Een branch betekent letterlijk vertakking, het is een soort kopie van de master-repo. Een branch word vaak gebruikt als tussenstap/testfase om code te testen.
 
 
 ## Hoe installeer je Git?
