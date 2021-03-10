@@ -3,3 +3,6 @@ Git is een versiebeheersoftware die het mogelijk maakt om je projecten te behere
 
 
 ## Hoe installeer je Git?
+```terminal
+sudo apt update
+```
