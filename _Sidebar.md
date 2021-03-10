@@ -14,6 +14,12 @@
 
 [Het Design](https://github.com/Mentalyzd/Fitbud/wiki/Het-Design)
 
+## Onderzoek
+[Github strategy]()
+<br>
+[Dev inviroment]()
+<br>
+
 ## Frontend Onderzoek
 [Frontend Progressive Enhancement](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Progressive-Enhancement)
 <br>
