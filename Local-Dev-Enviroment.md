@@ -11,6 +11,7 @@ Een Local Dev Environment is de plek waar je code ontwikkelt. Het geeft je de mo
 Voor dit project gebruik ik Visual Studio Code. Ik vind deze code editor erg handig omdat alles op een plek zit. Je hebt de terminal, git/github functies en extensies alles in een.
 
 <br>
+<br>
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/1200px-Node.js_logo.svg.png" width="120">
 
@@ -18,10 +19,12 @@ Voor dit project gebruik ik Visual Studio Code. Ik vind deze code editor erg han
 Als server gebruik ik Node.js met Express. Node is een open-source server environment dat runt op javascript. Express is een module wat je kan downloaden voor Node. Met Express kan je gemakkelijk routes en een server opstarten. 
 
 <br>
+<br>
 
 <img src="https://miro.medium.com/max/638/1*VcfWDfMSXGmfwed-iybBVw.png" width="100">
 
 ### Extensions
+
 
 ## Bronnen
 **Guru99.** Node.js Express FrameWork Tutorial - Learn in 10 Minutes. (z.d.). Guru99.
