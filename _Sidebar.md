@@ -37,5 +37,8 @@
 [Frontend Hoisting](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Hoisting)
 <br>
 
+## Peer review
+[a1 Peer Review](https://github.com/Mentalyzd/Fitbud/wiki/a1-Peer-Review)
+
 
 
