@@ -21,6 +21,9 @@
 [Local Dev Enviroment](https://github.com/Mentalyzd/Fitbud/wiki/Local-Dev-Enviroment)
 <br>
 
+## Deployment
+[Applicatie Deploy](https://github.com/Mentalyzd/Fitbud/wiki/Applicatie-Deploy)
+
 ## Frontend Onderzoek
 [Frontend Progressive Enhancement](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Progressive-Enhancement)
 <br>
@@ -39,7 +42,4 @@
 
 ## Peer review
 [a1 Peer Review](https://github.com/Mentalyzd/Fitbud/wiki/a1-Peer-Review)
-
-## Deployment
-[Applicatie Deploy](https://github.com/Mentalyzd/Fitbud/wiki/Applicatie-Deploy)
 
