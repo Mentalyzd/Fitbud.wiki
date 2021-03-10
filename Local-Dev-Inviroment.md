@@ -10,3 +10,13 @@ Voor dit project gebruik ik Visual Studio Code. Ik vind deze code editor erg han
 Als server gebruik ik Node.js met Express. Node is een open-source server enviroment dat runt op javascript. Express is een module wat je kan downloaden voor Node. Met express kan je gemakkelijk routes en een server opstarten. 
 
 ### Extensions
+
+## Bronnen
+**Guru99.** Node.js Express FrameWork Tutorial - Learn in 10 Minutes. (z.d.). Guru99.
+https://www.guru99.com/node-js-express.html#:~:text=js%3F-,Express.,known%20as%20the%20MEAN%20stack.
+<br>
+**Codecademy.** What is Node?. (z.d.). Codecademy.
+https://www.codecademy.com/articles/what-is-node
+<br>
+**Sush Kelly.** How to set up a local development environment. (2019, 25 juli). Creativebloq.
+https://www.creativebloq.com/how-to/set-up-a-local-development-environment#:~:text=(Image%20credit%3A%20Future),development%20before%20uploading%20your%20site.
