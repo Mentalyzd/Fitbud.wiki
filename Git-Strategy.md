@@ -25,3 +25,6 @@ sudo --version
 Output
 git version 2.25.1
 ```
+
+## Git configureren
+### Stap 1
