@@ -3,7 +3,7 @@ Een Local Dev Inviroment is de plek waar je code ontwikkelt. Het geeft je de mog
 
 ## Mijn Inviroment
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/1200px-Visual_Studio_Code_1.35_icon.svg.png" width="300">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/1200px-Visual_Studio_Code_1.35_icon.svg.png" width="100">
 
 ### Visual Studio Code
 Voor dit project gebruik ik Visual Studio Code. Ik vind deze code editor erg handig omdat alles op een plek zit. Je hebt de terminal, git/github functies en extensies alles in een.
