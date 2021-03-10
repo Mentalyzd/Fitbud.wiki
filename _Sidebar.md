@@ -15,7 +15,7 @@
 [Het Design](https://github.com/Mentalyzd/Fitbud/wiki/Het-Design)
 
 ## Onderzoek
-[Github Strategy]()
+[Git Strategy]()
 <br>
 
 [Local Dev Inviroment]()
