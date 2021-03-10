@@ -10,13 +10,18 @@ sudo apt update
 ```
 
 ### Stap 2
-Installeer git met apt install
+Installeer Git met apt install
 ```
 sudo apt install git
 ```
 
 ### Stap 3
-Controleer of git goed is geïnstalleerd
+Controleer of Git goed is geïnstalleerd
 ```
-sudo --version 
+sudo --version
+```
+
+```
+Output
+git version 2.25.1
 ```
