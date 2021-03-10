@@ -40,5 +40,6 @@
 ## Peer review
 [a1 Peer Review](https://github.com/Mentalyzd/Fitbud/wiki/a1-Peer-Review)
 
-
+## Deployment
+[Applicatie Deploy](https://github.com/Mentalyzd/Fitbud/wiki/Applicatie-Deploy)
 
