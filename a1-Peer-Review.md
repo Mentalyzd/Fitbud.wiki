@@ -1,1 +1,5 @@
-![](https://github.com/Mentalyzd/Fitbud/files/6118924/a1-peer-review_Christiaan.pdf)
+![a1-peer-review_Christiaan-1](https://user-images.githubusercontent.com/32453774/110699471-2ef66a80-81ef-11eb-9c7e-79a4a376cab9.png)
+![a1-peer-review_Christiaan-2](https://user-images.githubusercontent.com/32453774/110699474-2ef66a80-81ef-11eb-8d0e-b0e698bd4541.png)
+![a1-peer-review_Christiaan-3](https://user-images.githubusercontent.com/32453774/110699475-2f8f0100-81ef-11eb-83b2-658c3397220d.png)
+![a1-peer-review_Christiaan-4](https://user-images.githubusercontent.com/32453774/110699476-2f8f0100-81ef-11eb-94e9-88116b10af17.png)
+![a1-peer-review_Christiaan-5](https://user-images.githubusercontent.com/32453774/110699470-2dc53d80-81ef-11eb-9737-48aaefd2478c.png)
