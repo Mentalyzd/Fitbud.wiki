@@ -5,25 +5,28 @@ Een Local Dev Environment is de plek waar je code ontwikkelt. Het geeft je de mo
 
 ## Mijn Environment
 
+### Visual Studio Code
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/1200px-Visual_Studio_Code_1.35_icon.svg.png" width="100">
 
-### Visual Studio Code
 Voor dit project gebruik ik Visual Studio Code. Ik vind deze code editor erg handig omdat alles op een plek zit. Je hebt de terminal, git/github functies en extensies alles in een.
 
 <br>
 <br>
 
+### Server
+
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/1200px-Node.js_logo.svg.png" width="120">
 
-### Server
 Als server gebruik ik Node.js met Express. Node is een open-source server environment dat runt op javascript. Express is een module wat je kan downloaden voor Node. Met Express kan je gemakkelijk routes en een server opstarten. 
 
 <br>
 <br>
 
+### Extensions
+
 <img src="https://miro.medium.com/max/638/1*VcfWDfMSXGmfwed-iybBVw.png" width="100">
 
-### Extensions
+
 
 
 ## Bronnen
