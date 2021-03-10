@@ -44,3 +44,8 @@ Controleer je Git configuratie
 ```
 git config --list
 ```
+```
+Output
+user.name=JOUW_NAAM
+user.email=JOUW_EMAIL
+```
