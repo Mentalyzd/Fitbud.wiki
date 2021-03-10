@@ -62,3 +62,9 @@ user.email=JOUW_EMAIL
 ## Bronnen
 **Lisa Tagliaferri.** How To Install Git on Ubuntu 20.04. (2020, 29 mei). Digitalocean.
 https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-20-04
+<br>
+**Javatpoint.** Git Terminology. (z.d.). Javatpoint.
+https://www.javatpoint.com/git-terminology
+<br>
+**Git** 1.3 Aan de slag - Wat is Git? (z.d.). Git-scm.
+https://git-scm.com/book/nl/v2/Aan-de-slag-Wat-is-Git%3F#:~:text=Working%20tree%2C%20staging%20area%20en,objectdatabase%20van%20je%20project%20opslaat.&text=Je%20maakt%20een%20commit%2C%20hierbij,in%20je%20Git%20directory%20bewaard.
