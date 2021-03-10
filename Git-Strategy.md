@@ -28,3 +28,19 @@ git version 2.25.1
 
 ## Git configureren
 ### Stap 1
+Configureer je Git/Github gebruikersnaam
+```
+git config --global user.name "JOUW_NAAM"
+```
+
+### Stap 2
+Configureer je Git/Github email
+```
+git config --global user.email "JOUW_EMAIL"
+```
+
+### Stap 3
+Controleer je Git configuratie
+```
+git config --list
+```
