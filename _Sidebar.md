@@ -15,9 +15,9 @@
 [Het Design](https://github.com/Mentalyzd/Fitbud/wiki/Het-Design)
 
 ## Onderzoek
-[Github strategy]()
+[Github Strategy]()
 <br>
-[Dev inviroment]()
+[Local Dev Inviroment]()
 <br>
 
 ## Frontend Onderzoek
