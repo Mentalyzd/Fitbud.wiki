@@ -23,6 +23,7 @@ sudo --version
 
 ```
 Output
+
 git version 2.25.1
 ```
 
@@ -46,6 +47,7 @@ git config --list
 ```
 ```
 Output
+
 user.name=JOUW_NAAM
 user.email=JOUW_EMAIL
 ```
