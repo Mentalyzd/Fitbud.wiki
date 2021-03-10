@@ -17,16 +17,16 @@ Voor dit project gebruik ik Visual Studio Code. Ik vind deze code editor erg han
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/1200px-Node.js_logo.svg.png" width="120">
 
-Als server gebruik ik Node.js met Express. Node is een open-source server environment dat runt op javascript. Express is een module wat je kan downloaden voor Node. Met Express kan je gemakkelijk routes en een server opstarten. 
+Als server gebruik ik Node.js met Express. Node is een open-source server environment dat runt op javascript. Express is een module wat je kan downloaden voor Node. Met Express kan je gemakkelijk routes en een server opstarten. Daarnaast gebruik ik als render engine EJS. EJS 
 
 <br>
 <br>
 
 ### Extensions
 
-<img src="https://miro.medium.com/max/638/1*VcfWDfMSXGmfwed-iybBVw.png" width="100">
+<img src="https://miro.medium.com/max/1400/1*3AdbbRN3GoTbz72XqfO96g.png" width="100">
 
-
+Als extensies gebruik ik EJS Language Support, ESLint en Tabnine Autocomplete. Deze Extensies maken het coderen makkelijker en begrijpelijker. Zo zorgt EJS Language Support ervoor dat wanneer je EJS schrijft het leesbaar word en meldingen geeft als je syntax niet goed is. De ESLint controleert je code op bugs, errors en aparte syntax van ES. Tabnine is een AI die tips geeft aan de hand hoe jij code schrijft.
 
 
 ## Bronnen
