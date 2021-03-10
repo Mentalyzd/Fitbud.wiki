@@ -9,11 +9,11 @@
 3. [De Wireframes & Wireflow](https://github.com/Mentalyzd/Fitbud/wiki/De-Wireframes-&-Wireflow)
 4. [Het Design](https://github.com/Mentalyzd/Fitbud/wiki/Het-Design)
 
-## Onderzoek
+### Onderzoek
 1. [Git Strategy](https://github.com/Mentalyzd/Fitbud/wiki/Git-Strategy)
 2. [Local Dev Enviroment](https://github.com/Mentalyzd/Fitbud/wiki/Local-Dev-Enviroment)
 
-## Deployment
+### Deployment
 1. [Applicatie Deploy](https://github.com/Mentalyzd/Fitbud/wiki/Applicatie-Deploy)
 
 ### Frontend Onderzoek
@@ -23,5 +23,5 @@
 4. [Frontend Closure](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Closure)
 5. [Frontend Hoisting](https://github.com/Mentalyzd/Fitbud/wiki/Frontend-Hoisting)
 
-## Peer review
+### Peer review
 1. [a1 Peer Review](https://github.com/Mentalyzd/Fitbud/wiki/a1-Peer-Review)
