@@ -1,9 +1,9 @@
-## Wat is een Local Dev Inviroment?
-Een Local Dev Inviroment is de plek waar je code ontwikkelt. Het geeft je de mogelijkheid om lokaal een applicatie uit te testen zonder dat de versie die online staat kapot gaat. Ook kan je lokaal zonder internet de veranderingen toepassen. Een belangrijk element van je ontwikkel omgeving is de terminal. De terminal laat je een lokale server opzetten door middel van bijvoorbeeld Node. Daarnaast heb je een code editor waarmee je je applicatie schrijft. Een goede code editor is Visual Studio Code, deze heeft een ingebouwde terminal en kan je handige extensions installeren.
+## Wat is een Local Dev Environment?
+Een Local Dev Environment is de plek waar je code ontwikkelt. Het geeft je de mogelijkheid om lokaal een applicatie uit te testen zonder dat de versie die online staat kapot gaat. Ook kan je lokaal zonder internet de veranderingen toepassen. Een belangrijk element van je ontwikkel omgeving is de terminal. De terminal laat je een lokale server opzetten door middel van bijvoorbeeld Node. Daarnaast heb je een code editor waarmee je je applicatie schrijft. Een goede code editor is Visual Studio Code, deze heeft een ingebouwde terminal en kan je handige extensions installeren.
 
 <br>
 
-## Mijn Inviroment
+## Mijn Environment
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/1200px-Visual_Studio_Code_1.35_icon.svg.png" width="100">
 
@@ -15,7 +15,7 @@ Voor dit project gebruik ik Visual Studio Code. Ik vind deze code editor erg han
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/1200px-Node.js_logo.svg.png" width="120">
 
 ### Server
-Als server gebruik ik Node.js met Express. Node is een open-source server enviroment dat runt op javascript. Express is een module wat je kan downloaden voor Node. Met express kan je gemakkelijk routes en een server opstarten. 
+Als server gebruik ik Node.js met Express. Node is een open-source server environment dat runt op javascript. Express is een module wat je kan downloaden voor Node. Met Express kan je gemakkelijk routes en een server opstarten. 
 
 <br>
 
