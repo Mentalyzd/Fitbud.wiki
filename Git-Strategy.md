@@ -1,5 +1,8 @@
 ## Wat is Git?
-Git is een versiebeheersoftware die het mogelijk maakt om je projecten te beheren.
+Git is een versiebeheersoftware die het mogelijk maakt om je projecten te beheren. Zo kan je oudere versies inzien en bekijken wat er is gewijzigd of verwijderd is. Het is erg handig om in teamverband hiermee aan de slag te gaan. Verschillende mensen kunnen tegelijkertijd aan hetzelfde project werken, zonder dat andermans code stuk gaat of niet meer werkt. Je kan ook gemakkelijk terug naar oudere versies van je code wanneer het huidige plan toch niet zo goed heeft uitgepakt.
+
+## Belangrijke Git terminologie
+- Commiten: 
 
 
 ## Hoe installeer je Git?
