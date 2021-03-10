@@ -24,7 +24,7 @@ Als server gebruik ik Node.js met Express. Node is een open-source server enviro
 
 ### Extensions
 
-<img src="https://miro.medium.com/max/1400/1*3AdbbRN3GoTbz72XqfO96g.png" width="100">
+<img src="https://miro.medium.com/max/1400/1*3AdbbRN3GoTbz72XqfO96g.png" width="150">
 
 Als extensies gebruik ik EJS Language Support, ESLint en Tabnine Autocomplete. Deze Extensies maken het coderen makkelijker en begrijpelijker. Zo zorgt EJS Language Support ervoor dat wanneer je EJS schrijft het leesbaar word en meldingen geeft als je syntax niet goed is. De ESLint controleert je code op bugs, errors en aparte syntax van ES. Tabnine is een AI die tips geeft aan de hand hoe jij code schrijft.
 
