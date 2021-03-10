@@ -53,5 +53,5 @@ user.email=JOUW_EMAIL
 ```
 
 ## Bronnen
-**Tiffany Tse.** What is Progressive Enhancement and Why Should You Care?. (2017, 15 feb). Shopify.
-https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
+**Lisa Tagliaferri.** How To Install Git on Ubuntu 20.04. (2020, 29 mei). Digitalocean.
+https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-20-04
